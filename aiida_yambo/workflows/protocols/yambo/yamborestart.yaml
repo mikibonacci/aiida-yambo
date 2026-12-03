@@ -59,6 +59,11 @@ protocols:
                 'BSSmod': 'd',
                 'Lkind': 'full',
                 'BSEQptR': [[1,1],''],
+                'BEnSteps': [300,''],
+                'BEnRange': [[0.0, 10.0],'eV'],
+                'BDmRange': [[0.1, 0.1],'eV'],
+                'BLongDir': [[1.0, 1.0, 1.0],''],
+                'LongDrXs': [[1.0, 1.0, 1.0],'']
                 }
     bse_moderate:
         description: 'Meta converged for most materials, higher computational cost than fast'
@@ -77,6 +82,11 @@ protocols:
                 'BSSmod': 'd',
                 'Lkind': 'full',
                 'BSEQptR': [[1,1],''],
+                'BEnSteps': [300,''],
+                'BEnRange': [[0.0, 10.0],'eV'],
+                'BDmRange': [[0.1, 0.1],'eV'],
+                'BLongDir': [[1.0, 1.0, 1.0],''],
+                'LongDrXs': [[1.0, 1.0, 1.0],'']
                 }
     bse_precise:
         description: 'Converged for most materials, higher computational cost than moderate'
@@ -95,4 +105,9 @@ protocols:
                 'BSSmod': 'd',
                 'Lkind': 'full',
                 'BSEQptR': [[1,1],''],
+                'BEnSteps': [300,''],
+                'BEnRange': [[0.0, 10.0],'eV'],
+                'BDmRange': [[0.1, 0.1],'eV'],
+                'BLongDir': [[1.0, 1.0, 1.0],''],
+                'LongDrXs': [[1.0, 1.0, 1.0],'']
                 }

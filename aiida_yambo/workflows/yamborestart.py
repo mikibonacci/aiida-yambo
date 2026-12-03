@@ -156,6 +156,8 @@ class YamboRestart(ProtocolMixin, BaseRestartWorkChain):
             parameters['variables']['BndsRnXs'] = parameters['variables'].pop('BndsRnXp')
             parameters['variables']['NGsBlkXs'] = parameters['variables'].pop('NGsBlkXp')
             parameters['variables']['BSENGBlk'] = parameters['variables']['NGsBlkXs']
+            parameters['variables'].pop('GTermKind',None)
+            parameters['variables'].pop('DysSolver',None)
         else:
             parameters['variables']['GbndRnge'] = parameters['variables']['BndsRnXp']
 
